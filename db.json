@@ -1,0 +1,344 @@
+{
+  "produtos": [
+    {
+      "nome": "Consignado",
+      "taxaJuros": "1.77",
+      "prazo": 144,
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "nome": "Crédito Pessoal",
+      "taxaJuros": 5.5,
+      "prazo": 24
+    },
+    {
+      "id": "4",
+      "nome": "Crédito Habitacional",
+      "taxaJuros": 1.5,
+      "prazo": 420
+    },
+    {
+      "nome": "Reforma Casa",
+      "taxaJuros": "1.4",
+      "prazo": "26",
+      "id": "52be"
+    },
+    {
+      "nome": "Crédito MEI",
+      "taxaJuros": "1.74",
+      "prazo": "120",
+      "id": "982d"
+    }
+  ],
+  "simulacao": [
+    {
+      "idSimulacao": 20231351,
+      "codigoProduto": 4,
+      "descricaoProduto": "Crédito Habitacional",
+      "meses": 24,
+      "taxaJuros": 0.0179,
+      "resultadoSimulacao": [
+        {
+          "tipo": "PRICE",
+          "parcelas": [
+            {
+              "numero": 1,
+              "valorPrestacao": 516.21,
+              "valorJuros": 179,
+              "valorAmortizacao": 337.21
+            },
+            {
+              "numero": 2,
+              "valorPrestacao": 516.21,
+              "valorJuros": 172.96,
+              "valorAmortizacao": 343.25
+            },
+            {
+              "numero": 3,
+              "valorPrestacao": 516.21,
+              "valorJuros": 166.81,
+              "valorAmortizacao": 349.39
+            },
+            {
+              "numero": 4,
+              "valorPrestacao": 516.21,
+              "valorJuros": 160.56,
+              "valorAmortizacao": 355.65
+            },
+            {
+              "numero": 5,
+              "valorPrestacao": 516.21,
+              "valorJuros": 154.19,
+              "valorAmortizacao": 362.01
+            },
+            {
+              "numero": 6,
+              "valorPrestacao": 516.21,
+              "valorJuros": 147.71,
+              "valorAmortizacao": 368.49
+            },
+            {
+              "numero": 7,
+              "valorPrestacao": 516.21,
+              "valorJuros": 141.12,
+              "valorAmortizacao": 375.09
+            },
+            {
+              "numero": 8,
+              "valorPrestacao": 516.21,
+              "valorJuros": 134.4,
+              "valorAmortizacao": 381.8
+            },
+            {
+              "numero": 9,
+              "valorPrestacao": 516.21,
+              "valorJuros": 127.57,
+              "valorAmortizacao": 388.64
+            },
+            {
+              "numero": 10,
+              "valorPrestacao": 516.21,
+              "valorJuros": 120.61,
+              "valorAmortizacao": 395.59
+            },
+            {
+              "numero": 11,
+              "valorPrestacao": 516.21,
+              "valorJuros": 113.53,
+              "valorAmortizacao": 402.68
+            },
+            {
+              "numero": 12,
+              "valorPrestacao": 516.21,
+              "valorJuros": 106.32,
+              "valorAmortizacao": 409.88
+            },
+            {
+              "numero": 13,
+              "valorPrestacao": 516.21,
+              "valorJuros": 98.99,
+              "valorAmortizacao": 417.22
+            },
+            {
+              "numero": 14,
+              "valorPrestacao": 516.21,
+              "valorJuros": 91.52,
+              "valorAmortizacao": 424.69
+            },
+            {
+              "numero": 15,
+              "valorPrestacao": 516.21,
+              "valorJuros": 83.92,
+              "valorAmortizacao": 432.29
+            },
+            {
+              "numero": 16,
+              "valorPrestacao": 516.21,
+              "valorJuros": 76.18,
+              "valorAmortizacao": 440.03
+            },
+            {
+              "numero": 17,
+              "valorPrestacao": 516.21,
+              "valorJuros": 68.3,
+              "valorAmortizacao": 447.91
+            },
+            {
+              "numero": 18,
+              "valorPrestacao": 516.21,
+              "valorJuros": 60.28,
+              "valorAmortizacao": 455.92
+            },
+            {
+              "numero": 19,
+              "valorPrestacao": 516.21,
+              "valorJuros": 52.12,
+              "valorAmortizacao": 464.08
+            },
+            {
+              "numero": 20,
+              "valorPrestacao": 516.21,
+              "valorJuros": 43.82,
+              "valorAmortizacao": 472.39
+            },
+            {
+              "numero": 21,
+              "valorPrestacao": 516.21,
+              "valorJuros": 35.36,
+              "valorAmortizacao": 480.85
+            },
+            {
+              "numero": 22,
+              "valorPrestacao": 516.21,
+              "valorJuros": 26.75,
+              "valorAmortizacao": 489.46
+            },
+            {
+              "numero": 23,
+              "valorPrestacao": 516.21,
+              "valorJuros": 17.99,
+              "valorAmortizacao": 498.22
+            },
+            {
+              "numero": 24,
+              "valorPrestacao": 516.21,
+              "valorJuros": 9.07,
+              "valorAmortizacao": 507.26
+            }
+          ]
+        },
+        {
+          "tipo": "SAC",
+          "parcelas": [
+            {
+              "numero": 1,
+              "valorPrestacao": 595.66,
+              "valorJuros": 179,
+              "valorAmortizacao": 416.66
+            },
+            {
+              "numero": 2,
+              "valorPrestacao": 595.66,
+              "valorJuros": 171.54,
+              "valorAmortizacao": 424.12
+            },
+            {
+              "numero": 3,
+              "valorPrestacao": 595.66,
+              "valorJuros": 163.94,
+              "valorAmortizacao": 431.71
+            },
+            {
+              "numero": 4,
+              "valorPrestacao": 595.66,
+              "valorJuros": 156.22,
+              "valorAmortizacao": 439.44
+            },
+            {
+              "numero": 5,
+              "valorPrestacao": 595.66,
+              "valorJuros": 148.35,
+              "valorAmortizacao": 447.31
+            },
+            {
+              "numero": 6,
+              "valorPrestacao": 595.66,
+              "valorJuros": 140.34,
+              "valorAmortizacao": 455.31
+            },
+            {
+              "numero": 7,
+              "valorPrestacao": 595.66,
+              "valorJuros": 132.19,
+              "valorAmortizacao": 463.46
+            },
+            {
+              "numero": 8,
+              "valorPrestacao": 595.66,
+              "valorJuros": 123.9,
+              "valorAmortizacao": 471.76
+            },
+            {
+              "numero": 9,
+              "valorPrestacao": 595.66,
+              "valorJuros": 115.45,
+              "valorAmortizacao": 480.2
+            },
+            {
+              "numero": 10,
+              "valorPrestacao": 595.66,
+              "valorJuros": 106.86,
+              "valorAmortizacao": 488.8
+            },
+            {
+              "numero": 11,
+              "valorPrestacao": 595.66,
+              "valorJuros": 98.11,
+              "valorAmortizacao": 497.55
+            },
+            {
+              "numero": 12,
+              "valorPrestacao": 595.66,
+              "valorJuros": 89.2,
+              "valorAmortizacao": 506.45
+            },
+            {
+              "numero": 13,
+              "valorPrestacao": 453.23,
+              "valorJuros": 80.14,
+              "valorAmortizacao": 373.09
+            },
+            {
+              "numero": 14,
+              "valorPrestacao": 453.23,
+              "valorJuros": 73.46,
+              "valorAmortizacao": 379.77
+            },
+            {
+              "numero": 15,
+              "valorPrestacao": 453.23,
+              "valorJuros": 66.66,
+              "valorAmortizacao": 386.57
+            },
+            {
+              "numero": 16,
+              "valorPrestacao": 453.23,
+              "valorJuros": 59.74,
+              "valorAmortizacao": 393.49
+            },
+            {
+              "numero": 17,
+              "valorPrestacao": 453.23,
+              "valorJuros": 52.7,
+              "valorAmortizacao": 400.53
+            },
+            {
+              "numero": 18,
+              "valorPrestacao": 453.23,
+              "valorJuros": 45.53,
+              "valorAmortizacao": 407.7
+            },
+            {
+              "numero": 19,
+              "valorPrestacao": 453.23,
+              "valorJuros": 38.23,
+              "valorAmortizacao": 415
+            },
+            {
+              "numero": 20,
+              "valorPrestacao": 453.23,
+              "valorJuros": 30.8,
+              "valorAmortizacao": 422.43
+            },
+            {
+              "numero": 21,
+              "valorPrestacao": 453.23,
+              "valorJuros": 23.24,
+              "valorAmortizacao": 429.99
+            },
+            {
+              "numero": 22,
+              "valorPrestacao": 453.23,
+              "valorJuros": 15.54,
+              "valorAmortizacao": 437.69
+            },
+            {
+              "numero": 23,
+              "valorPrestacao": 438.57,
+              "valorJuros": 7.71,
+              "valorAmortizacao": 430.85
+            },
+            {
+              "numero": 24,
+              "valorPrestacao": 0,
+              "valorJuros": 0,
+              "valorAmortizacao": 0
+            }
+          ]
+        }
+      ],
+      "id": "aaea"
+    }
+  ]
+}
